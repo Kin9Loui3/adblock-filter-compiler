@@ -1,6 +1,6 @@
 # Title: Kin9Loui3's Compiled Whitelist
 # Description: Compiled whitelist filter
-# Last Modified: 2026-12-09 03:09:55
+# Last Modified: 2026-12-10 07:19:08
 # Domain Count: 169
 # Duplicates Removed: 148
 # Domains Compressed: 148
